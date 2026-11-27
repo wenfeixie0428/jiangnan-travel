@@ -1,0 +1,39 @@
+/* Scope: supplied title artwork, compact overview and handoff entry details. */
+:root{--title-ink:42px;--title-region:62px}
+.pagehead .title-today{position:relative;top:-1.480788px;width:131.526316px!important;height:auto!important;max-width:none;left:-4.421053px;opacity:1;filter:none;transform:none;object-fit:contain}
+.overview-cover .overview-brand{position:relative;width:137.860000px!important;height:auto!important;max-width:none;left:-4.520000px;opacity:1;filter:none;transform:none;object-fit:contain}
+.pagehead .title-discover{position:relative;top:-0.234038px;width:74.520000px!important;height:auto!important;max-width:none;left:-4.320000px;opacity:1;filter:none;transform:none;object-fit:contain}
+.pagehead .title-ledger{position:relative;top:1.907265px;width:70.950000px!important;height:auto!important;max-width:none;left:-4.400000px;opacity:1;filter:none;transform:none;object-fit:contain}
+.pagehead{height:var(--title-region);min-height:var(--title-region);align-items:center}
+.trip-overview.overview-cover{min-height:148px;height:148px;grid-template-columns:minmax(0,1fr) 186px;margin-bottom:12px;align-items:center}
+.overview-cover>div.overview-copy{align-self:start;padding:6.946933px 0 0}
+.overview-cover .overview-brand{margin:0 0 8px}
+.overview-cover .overview-dates{margin:0 0 6px;font:400 12px/1.5 var(--font-number);white-space:nowrap}
+.overview-meta-row{display:flex;align-items:center;gap:8px;white-space:nowrap;font:400 13px/1.5 var(--font-ui);color:var(--brown)}
+.overview-meta-row .overview-duration{display:inline-block;margin:0;background:var(--line);padding:3px 6px;border-radius:6px;font:500 12px/1.4 var(--font-ui);white-space:nowrap}
+.overview-cover .overview-building{width:100%;max-width:186px;height:auto;justify-self:end;object-fit:contain}
+.overview-section-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.overview-section-row .overview-section-title{margin:0;font:600 18px/1.5 var(--font-ui)}
+.overview-section-row .overview-nights{font:400 12px/1.5 var(--font-ui);color:var(--muted);white-space:nowrap}
+@media(max-width:380px){:root{--title-ink:42px}.overview-cover .overview-dates{font-size:11px}.overview-meta-row{gap:6px;font-size:12px}.overview-section-row .overview-nights{font-size:11px}}
+@media(min-width:700px){.trip-overview.overview-cover{min-height:148px;height:148px;grid-template-columns:minmax(0,1fr) 198px}.overview-cover .overview-building{max-width:198px}}
+
+/* New handoff: local entry placement, city badges and subdued payer summaries. */
+.daycontent h3{display:flex;align-items:center;gap:6px}
+.daycontent h3 small{margin-left:0}
+.city-tag{display:inline-block;border-radius:5px;padding:2px 6px;font:500 12px/1.4 var(--font-ui);white-space:nowrap}
+.city-shanghai{background:#F4E4D7;color:#9C6545}
+.city-suzhou{background:#E5EBDD;color:#52664F}
+.balance .payer-summary button{color:#746B61;font-weight:400}
+.ledger-quick-entry{margin:0 0 12px;min-height:46px}
+.place-choices{display:grid;gap:8px;margin:16px 0 0}
+.place-choices button{min-height:46px}
+.place-choices button:not(.link){background:var(--line);color:var(--brown);border:0}
+.place-choices .link{color:var(--muted);font-weight:400}
+
+/* Only the add-place chooser uses a compact, shared title/close row. */
+dialog.place-choice-dialog{height:fit-content;min-height:0;padding:17px}
+.place-choice-dialog #sheetbody>.row.between:first-child{position:static;min-height:44px;padding:0;margin:0;align-items:center;gap:12px}
+.place-choice-dialog #sheetbody>.row.between:first-child h2{margin:0;font-size:20px;line-height:1.5}
+.place-choice-dialog .place-choices{margin:8px 0 0;gap:8px}
+.place-choice-dialog .place-choices .link{min-height:44px}
