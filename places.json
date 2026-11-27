@@ -95,7 +95,19 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "街景、小店"
+    "highlights": "街景、小店",
+    "photo": {
+      "filename": "place-02.webp",
+      "title": "File:Yuyuan Rd. Shanghai.JPG",
+      "author": "Livelikerw",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yuyuan_Rd._Shanghai.JPG",
+      "date": "2014-02-08 15:52:47",
+      "description": "​愚园路中实新村附近街景",
+      "modifications": "Resized and converted to WebP; no crop or content edits.",
+      "detailOnly": false
+    }
   },
   {
     "id": "上海_黄金城道",
@@ -154,7 +166,19 @@
     "coords": null,
     "highlights": "街景、热门",
     "photoSource": "https://commons.wikimedia.org/wiki/File:WukangRd_sh.JPG",
-    "photoNote": "2009年10月20日历史建筑实拍"
+    "photoNote": "2009年10月20日历史建筑实拍",
+    "photo": {
+      "filename": "place-01.webp",
+      "title": "File:WukangRd sh.JPG",
+      "author": "Shypanda",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:WukangRd_sh.JPG",
+      "date": "2009-10-20",
+      "description": "​武康路210号",
+      "modifications": "Resized and converted to WebP; no crop or content edits.",
+      "detailOnly": false
+    }
   },
   {
     "id": "上海_湖南路",
@@ -1205,7 +1229,19 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "街景"
+    "highlights": "街景",
+    "photo": {
+      "filename": "place-15.webp",
+      "title": "File:Suzhou Pingjiang Road.jpg",
+      "author": "User:Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suzhou_Pingjiang_Road.jpg",
+      "date": "2011-02-07",
+      "description": "Pingjiang Road in Suzhou",
+      "modifications": "Resized and converted to WebP; no crop or content edits.",
+      "detailOnly": true
+    }
   },
   {
     "id": "苏州_苏式下午茶",

@@ -1,1 +1,1 @@
-{"name":"沪苏秋日手账","short_name":"秋日手账","start_url":"./","scope":"./","display":"standalone","background_color":"#f8f6f2","theme_color":"#f8f6f2","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name": "沪苏漫游", "short_name": "沪苏漫游", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#F6F3EE", "theme_color": "#F6F3EE", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
