@@ -1,0 +1,593 @@
+{
+  "routes": [
+    {
+      "a": "上海酒店",
+      "b": "虹桥机场T2",
+      "min": 35,
+      "max": 50,
+      "description": "2号线江苏路直达",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "上海酒店",
+      "b": "虹桥站",
+      "min": 40,
+      "max": 55,
+      "description": "2号线直达",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "上海酒店",
+      "b": "新华路",
+      "min": 25,
+      "max": 35,
+      "description": "11号线交通大学＋步行",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "上海酒店",
+      "b": "愚园路",
+      "min": 10,
+      "max": 20,
+      "description": "步行",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "幸福路",
+      "b": "浦东美术馆室外日落长廊",
+      "min": 40,
+      "max": 55,
+      "description": "10号线转2号线",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "浦东美术馆室外日落长廊",
+      "b": "东昌路渡口",
+      "min": 15,
+      "max": 25,
+      "description": "滨江步行",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "东昌路渡口",
+      "b": "金陵东路渡口",
+      "min": 10,
+      "max": 25,
+      "description": "东金线；末班参考18:15",
+      "status": "规划估算，非实时导航",
+      "reversible": false,
+      "fareSingle": 2
+    },
+    {
+      "a": "金陵东路渡口",
+      "b": "上海酒店",
+      "min": 35,
+      "max": 45,
+      "description": "南京东路2号线",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "上海酒店",
+      "b": "上海迪士尼乐园",
+      "min": 65,
+      "max": 80,
+      "description": "11号线直达",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "上海酒店",
+      "b": "秋霞圃",
+      "min": 70,
+      "max": 90,
+      "description": "11号线嘉定北＋公交或打车",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "上海酒店",
+      "b": "武康路",
+      "min": 20,
+      "max": 30,
+      "description": "11号线交通大学＋步行",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "淮海中路",
+      "b": "上海酒店",
+      "min": 30,
+      "max": 45,
+      "description": "13号线南京西路转2号线，站外换乘",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "静安大悦城",
+      "b": "上海酒店",
+      "min": 30,
+      "max": 45,
+      "description": "8号线人民广场转2号线",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "苏州站",
+      "b": "苏州酒店",
+      "min": 25,
+      "max": 40,
+      "description": "4号线乐桥，步行或换1号线",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "苏州酒店",
+      "b": "道前街",
+      "min": 10,
+      "max": 20,
+      "description": "步行",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "苏州酒店",
+      "b": "定慧寺",
+      "min": 15,
+      "max": 25,
+      "description": "1号线或打车",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "定慧寺",
+      "b": "双塔市集",
+      "min": 5,
+      "max": 15,
+      "description": "步行",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "苏州酒店",
+      "b": "西园寺",
+      "min": 20,
+      "max": 35,
+      "description": "地铁＋步行或打车",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "西园寺",
+      "b": "留园",
+      "min": 10,
+      "max": 20,
+      "description": "步行",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "留园",
+      "b": "山塘街",
+      "min": 15,
+      "max": 25,
+      "description": "步行或打车",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "西园寺",
+      "b": "虎丘",
+      "min": 20,
+      "max": 35,
+      "description": "公交或打车",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "西园寺",
+      "b": "枫桥景区",
+      "min": 20,
+      "max": 30,
+      "description": "公交或打车",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "苏州酒店",
+      "b": "天平山",
+      "min": 60,
+      "max": 90,
+      "description": "1号线木渎＋公交4路",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "苏州酒店",
+      "b": "苏州博物馆本馆",
+      "min": 20,
+      "max": 35,
+      "description": "地铁或打车",
+      "status": "规划估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "金陵东路渡口",
+      "b": "东昌路渡口",
+      "min": 10,
+      "max": 25,
+      "description": "东金线；末班参考18:30",
+      "status": "规划估算，非实时导航",
+      "reversible": false,
+      "fareSingle": 2
+    }
+  ],
+  "schedule": [
+    {
+      "station": "江苏路",
+      "line": "11号线",
+      "direction": "迪士尼",
+      "first": "06:10",
+      "last": "22:58",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "江苏路",
+      "line": "11号线",
+      "direction": "嘉定北",
+      "first": "05:56",
+      "last": "23:16",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "迪士尼",
+      "line": "11号线",
+      "direction": "嘉定北",
+      "first": "05:58",
+      "last": "22:30",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "迪士尼",
+      "line": "11号线",
+      "direction": "花桥",
+      "first": "06:02",
+      "last": "22:25",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "嘉定北",
+      "line": "11号线",
+      "direction": "迪士尼",
+      "first": "05:36",
+      "last": "22:10",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "江苏路",
+      "line": "2号线",
+      "direction": "虹桥方向",
+      "first": "05:44",
+      "last": "23:38",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "陆家嘴",
+      "line": "2号线",
+      "direction": "虹桥方向",
+      "first": "05:31",
+      "last": "23:24",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "淮海中路",
+      "line": "13号线",
+      "direction": "金运路",
+      "first": "06:10",
+      "last": "23:09",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "曲阜路",
+      "line": "8号线",
+      "direction": "沈杜公路",
+      "first": "05:57",
+      "last": "22:57",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "养育巷",
+      "line": "1号线",
+      "direction": "钟南街",
+      "first": "06:01",
+      "last": "22:56",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "养育巷",
+      "line": "1号线",
+      "direction": "木渎",
+      "first": "06:01",
+      "last": "23:02",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "苏州火车站",
+      "line": "4号线",
+      "direction": "同里",
+      "first": "05:43",
+      "last": "22:40",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "苏州火车站",
+      "line": "4号线",
+      "direction": "龙道浜",
+      "first": "06:22",
+      "last": "23:09",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "虎丘",
+      "line": "6号线",
+      "direction": "南斜步",
+      "first": "05:52",
+      "last": "22:32",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "虎丘",
+      "line": "6号线",
+      "direction": "苏州新区火车站",
+      "first": "06:35",
+      "last": "23:15",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "东昌路渡口",
+      "line": "东金线",
+      "direction": "金陵东路",
+      "first": null,
+      "last": "18:15",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "东昌路渡口",
+      "line": "东复线",
+      "direction": "复兴东路",
+      "first": null,
+      "last": "21:00",
+      "status": "前期查询参考，旅行日期待复核"
+    },
+    {
+      "station": "江苏路",
+      "line": "2号线",
+      "direction": "浦东机场",
+      "first": "05:52",
+      "last": "22:24",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "江苏路",
+      "line": "2号线",
+      "direction": "广兰路",
+      "first": null,
+      "last": "23:09",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "南京东路",
+      "line": "2号线",
+      "direction": "虹桥方向",
+      "first": "05:34",
+      "last": "23:27",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "人民广场",
+      "line": "2号线",
+      "direction": "虹桥方向",
+      "first": "05:37",
+      "last": "23:30",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "南京西路",
+      "line": "2号线",
+      "direction": "虹桥方向",
+      "first": "05:39",
+      "last": "23:32",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "静安寺",
+      "line": "2号线",
+      "direction": "虹桥方向",
+      "first": "05:41",
+      "last": "23:35",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "虹桥2号航站楼",
+      "line": "2号线",
+      "direction": "市区",
+      "first": "05:33",
+      "last": "22:50",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "淮海中路",
+      "line": "13号线",
+      "direction": "张江路",
+      "first": "06:06",
+      "last": "23:06",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "南京西路",
+      "line": "13号线",
+      "direction": "金运路",
+      "first": "06:12",
+      "last": "23:12",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "南京西路",
+      "line": "13号线",
+      "direction": "张江路",
+      "first": "06:04",
+      "last": "23:04",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "曲阜路",
+      "line": "8号线",
+      "direction": "市光路",
+      "first": "06:08",
+      "last": "23:08",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "曲阜路",
+      "line": "12号线",
+      "direction": "七莘路",
+      "first": "06:07",
+      "last": "23:07",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "曲阜路",
+      "line": "12号线",
+      "direction": "金海路",
+      "first": "05:57",
+      "last": "23:10",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "苏州火车站",
+      "line": "2号线",
+      "direction": "桑田岛",
+      "first": "05:53",
+      "last": "23:31",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "苏州火车站",
+      "line": "2号线",
+      "direction": "骑河",
+      "first": "05:49",
+      "last": "23:19",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "乐桥",
+      "line": "1号线",
+      "direction": "钟南街",
+      "first": "06:03",
+      "last": "22:58",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "乐桥",
+      "line": "1号线",
+      "direction": "木渎",
+      "first": "06:00",
+      "last": "23:00",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "乐桥",
+      "line": "4号线",
+      "direction": "同里",
+      "first": "05:50",
+      "last": "22:47",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "乐桥",
+      "line": "4号线",
+      "direction": "龙道浜",
+      "first": "06:15",
+      "last": "23:03",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "山塘街",
+      "line": "2号线",
+      "direction": "桑田岛",
+      "first": "05:56",
+      "last": "23:34",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "山塘街",
+      "line": "2号线",
+      "direction": "骑河",
+      "first": "05:46",
+      "last": "23:16",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "石路",
+      "line": "2号线",
+      "direction": "桑田岛",
+      "first": "05:58",
+      "last": "23:35",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "石路",
+      "line": "2号线",
+      "direction": "骑河",
+      "first": "05:59",
+      "last": "23:14",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "广济南路",
+      "line": "1号线",
+      "direction": "钟南街",
+      "first": "05:59",
+      "last": "22:54",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "广济南路",
+      "line": "1号线",
+      "direction": "木渎",
+      "first": "06:04",
+      "last": "23:04",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "广济南路",
+      "line": "2号线",
+      "direction": "桑田岛",
+      "first": "06:00",
+      "last": "23:38",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "广济南路",
+      "line": "2号线",
+      "direction": "骑河",
+      "first": "05:43",
+      "last": "23:13",
+      "status": "前期会话参考，未在本轮逐站复核"
+    },
+    {
+      "station": "金陵东路渡口",
+      "line": "东金线",
+      "direction": "东昌路",
+      "first": "07:15",
+      "last": "18:30",
+      "status": "前期会话参考，未在本轮逐站复核"
+    }
+  ]
+}

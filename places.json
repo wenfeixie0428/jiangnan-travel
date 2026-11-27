@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "上海_新华路",
+    "city": "上海",
+    "region": "长宁",
+    "name": "新华路",
+    "price": 0,
+    "duration": 50,
+    "tags": [
+      "街景",
+      "梧桐"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景、梧桐"
+  },
+  {
+    "id": "上海_番禺路",
+    "city": "上海",
+    "region": "长宁",
+    "name": "番禺路",
+    "price": 0,
+    "duration": 25,
+    "tags": [
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景"
+  },
+  {
+    "id": "上海_幸福路",
+    "city": "上海",
+    "region": "长宁",
+    "name": "幸福路",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "小店"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "小店",
+    "address": "番禺路381号幸福里（街区参考入口，并非幸福路全段）",
+    "addressSource": "https://whlyj.sh.gov.cn/gqfc/20220812/834242c02f564d80969693185ad34d2b.html",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "上海_上生·新所",
+    "city": "上海",
+    "region": "长宁",
+    "name": "上生·新所",
+    "price": 0,
+    "duration": 50,
+    "tags": [
+      "商业"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业",
+    "address": "延安西路1262号",
+    "addressSource": "https://www.shcn.gov.cn/col6991/20260217/1305794.html",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "上海_愚园路",
+    "city": "上海",
+    "region": "长宁",
+    "name": "愚园路",
+    "price": 0,
+    "duration": 50,
+    "tags": [
+      "街景",
+      "小店"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景、小店"
+  },
+  {
+    "id": "上海_黄金城道",
+    "city": "上海",
+    "region": "长宁",
+    "name": "黄金城道",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "银杏",
+      "大片赏秋"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "银杏、大片赏秋"
+  },
+  {
+    "id": "上海_中山公园",
+    "city": "上海",
+    "region": "长宁",
+    "name": "中山公园",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "公园",
+      "秋色"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "公园、秋色"
+  },
+  {
+    "id": "上海_武康路",
+    "city": "上海",
+    "region": "衡复",
+    "name": "武康路",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "街景",
+      "热门"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景、热门",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:WukangRd_sh.JPG",
+    "photoNote": "2009年10月20日历史建筑实拍"
+  },
+  {
+    "id": "上海_湖南路",
+    "city": "上海",
+    "region": "衡复",
+    "name": "湖南路",
+    "price": 0,
+    "duration": 30,
+    "tags": [
+      "街景",
+      "安静"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景、安静"
+  },
+  {
+    "id": "上海_五原路",
+    "city": "上海",
+    "region": "衡复",
+    "name": "五原路",
+    "price": 0,
+    "duration": 25,
+    "tags": [
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景"
+  },
+  {
+    "id": "上海_余庆路",
+    "city": "上海",
+    "region": "衡复",
+    "name": "余庆路",
+    "price": 0,
+    "duration": 25,
+    "tags": [
+      "街景",
+      "安静"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景、安静"
+  },
+  {
+    "id": "上海_安福路",
+    "city": "上海",
+    "region": "衡复",
+    "name": "安福路",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "小店",
+      "热门"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "小店、热门"
+  },
+  {
+    "id": "上海_乌鲁木齐中路",
+    "city": "上海",
+    "region": "衡复",
+    "name": "乌鲁木齐中路",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "小店"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "小店"
+  },
+  {
+    "id": "上海_绍兴路",
+    "city": "上海",
+    "region": "衡复",
+    "name": "绍兴路",
+    "price": 0,
+    "duration": 25,
+    "tags": [
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景"
+  },
+  {
+    "id": "上海_思南路",
+    "city": "上海",
+    "region": "衡复",
+    "name": "思南路",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景"
+  },
+  {
+    "id": "上海_思南公馆",
+    "city": "上海",
+    "region": "衡复",
+    "name": "思南公馆",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "商业"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业"
+  },
+  {
+    "id": "上海_徐家汇书院",
+    "city": "上海",
+    "region": "衡复",
+    "name": "徐家汇书院",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "室内"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "室内"
+  },
+  {
+    "id": "上海_复兴公园",
+    "city": "上海",
+    "region": "市中心",
+    "name": "复兴公园",
+    "price": 0,
+    "duration": 50,
+    "tags": [
+      "公园",
+      "秋色"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "公园、秋色"
+  },
+  {
+    "id": "上海_人民公园",
+    "city": "上海",
+    "region": "市中心",
+    "name": "人民公园",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "公园",
+      "秋色"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "公园、秋色"
+  },
+  {
+    "id": "上海_人民广场",
+    "city": "上海",
+    "region": "市中心",
+    "name": "人民广场",
+    "price": 0,
+    "duration": 20,
+    "tags": [
+      "广场"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "广场"
+  },
+  {
+    "id": "上海_静安雕塑公园",
+    "city": "上海",
+    "region": "市中心",
+    "name": "静安雕塑公园",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "公园",
+      "银杏"
+    ],
+    "open": "00:00",
+    "close": "24:00",
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "公园、银杏"
+  },
+  {
+    "id": "上海_延中广场公园",
+    "city": "上海",
+    "region": "市中心",
+    "name": "延中广场公园",
+    "price": 0,
+    "duration": 30,
+    "tags": [
+      "公园"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "公园"
+  },
+  {
+    "id": "上海_上海音乐厅广场",
+    "city": "上海",
+    "region": "市中心",
+    "name": "上海音乐厅广场",
+    "price": 0,
+    "duration": 20,
+    "tags": [
+      "建筑"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "建筑"
+  },
+  {
+    "id": "上海_HAI550",
+    "city": "上海",
+    "region": "市中心",
+    "name": "HAI550",
+    "price": 0,
+    "duration": 50,
+    "tags": [
+      "商业",
+      "室内"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业、室内"
+  },
+  {
+    "id": "上海_TX淮海",
+    "city": "上海",
+    "region": "市中心",
+    "name": "TX淮海",
+    "price": 0,
+    "duration": 60,
+    "tags": [
+      "商业",
+      "室内"
+    ],
+    "open": "10:00",
+    "close": "22:00",
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业、室内"
+  },
+  {
+    "id": "上海_淮海中路",
+    "city": "上海",
+    "region": "市中心",
+    "name": "淮海中路",
+    "price": 0,
+    "duration": 40,
+    "tags": [
+      "商业"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业"
+  },
+  {
+    "id": "上海_静安大悦城",
+    "city": "上海",
+    "region": "市中心",
+    "name": "静安大悦城",
+    "price": 0,
+    "duration": 75,
+    "tags": [
+      "商业",
+      "室内"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业、室内"
+  },
+  {
+    "id": "上海_K11",
+    "city": "上海",
+    "region": "市中心",
+    "name": "K11",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "商业",
+      "室内"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业、室内"
+  },
+  {
+    "id": "上海_百联ZX",
+    "city": "上海",
+    "region": "市中心",
+    "name": "百联ZX",
+    "price": 0,
+    "duration": 30,
+    "tags": [
+      "商业",
+      "低优先"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业、低优先"
+  },
+  {
+    "id": "上海_迪美购物中心",
+    "city": "上海",
+    "region": "市中心",
+    "name": "迪美购物中心",
+    "price": 0,
+    "duration": 30,
+    "tags": [
+      "商业",
+      "低优先"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业、低优先"
+  },
+  {
+    "id": "上海_浦东美术馆室外日落长廊",
+    "city": "上海",
+    "region": "滨江",
+    "name": "浦东美术馆室外日落长廊",
+    "price": 0,
+    "duration": 50,
+    "tags": [
+      "日落",
+      "江景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "日落、江景",
+    "address": "上海市浦东新区滨江大道2777号（美术馆地址，室外入口待确认）",
+    "addressSource": "https://www.museumofartpd.org.cn/visit",
+    "addressChecked": "2026-11-27",
+    "access": "陆家嘴站2号口（美术馆官方指引）",
+    "notice": "美术馆11月16日至12月15日临时闭馆；室外长廊通行未确认，若受限改去附近浦东滨江观景。",
+    "noticeSource": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
+  },
+  {
+    "id": "上海_陆家嘴滨江",
+    "city": "上海",
+    "region": "滨江",
+    "name": "陆家嘴滨江",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "江景",
+      "夜景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "江景、夜景",
+    "address": "滨江大道2967号滨江公园（参考观景点）",
+    "addressSource": "https://whlyj.sh.gov.cn/4ajjq/20201124/443f58de2810480abb4be3f2a7c4aeaa.html",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "上海_东昌路渡口",
+    "city": "上海",
+    "region": "滨江",
+    "name": "东昌路渡口",
+    "price": 0,
+    "duration": 10,
+    "tags": [
+      "交通"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "交通"
+  },
+  {
+    "id": "上海_东金线轮渡",
+    "city": "上海",
+    "region": "滨江",
+    "name": "东金线轮渡",
+    "price": 2,
+    "duration": 20,
+    "tags": [
+      "交通",
+      "夜景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "交通、夜景",
+    "address": "东昌路渡口（浦东上船）",
+    "notice": "双人参考4元；抵达即生成待确认费用，实际乘船后再确认。末班参考18:15。"
+  },
+  {
+    "id": "上海_金陵东路渡口",
+    "city": "上海",
+    "region": "滨江",
+    "name": "金陵东路渡口",
+    "price": 0,
+    "duration": 10,
+    "tags": [
+      "交通"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "交通"
+  },
+  {
+    "id": "上海_外滩",
+    "city": "上海",
+    "region": "滨江",
+    "name": "外滩",
+    "price": 0,
+    "duration": 30,
+    "tags": [
+      "夜景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "夜景"
+  },
+  {
+    "id": "上海_秋霞圃",
+    "city": "上海",
+    "region": "嘉定",
+    "name": "秋霞圃",
+    "price": 10,
+    "duration": 75,
+    "tags": [
+      "红枫",
+      "大片赏秋"
+    ],
+    "open": "08:00",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "红枫、大片赏秋",
+    "address": "上海市嘉定区东大街314号",
+    "addressSource": "https://cmp.whlyj.sh.gov.cn/CMP/tpr_view.ac?id=623877541c5e4e3ea231f5a7bc9195b2",
+    "addressChecked": "2026-11-27",
+    "access": "11号线嘉定北站，换嘉定12路至博乐广场站"
+  },
+  {
+    "id": "上海_州桥老街",
+    "city": "上海",
+    "region": "嘉定",
+    "name": "州桥老街",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景"
+  },
+  {
+    "id": "上海_法华塔院",
+    "city": "上海",
+    "region": "嘉定",
+    "name": "法华塔院",
+    "price": 0,
+    "duration": 25,
+    "tags": [
+      "建筑"
+    ],
+    "open": "09:00",
+    "close": "16:00",
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "建筑"
+  },
+  {
+    "id": "上海_汇龙潭公园",
+    "city": "上海",
+    "region": "嘉定",
+    "name": "汇龙潭公园",
+    "price": 5,
+    "duration": 50,
+    "tags": [
+      "公园",
+      "临时关闭"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "公园、临时关闭",
+    "notice": "临时闭园，恢复开放前不推荐。"
+  },
+  {
+    "id": "上海_嘉定孔庙",
+    "city": "上海",
+    "region": "嘉定",
+    "name": "嘉定孔庙",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "建筑"
+    ],
+    "open": "08:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "建筑"
+  },
+  {
+    "id": "上海_千年古银杏园",
+    "city": "上海",
+    "region": "嘉定",
+    "name": "千年古银杏园",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "银杏",
+      "远郊"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "银杏、远郊"
+  },
+  {
+    "id": "上海_上海迪士尼乐园",
+    "city": "上海",
+    "region": "浦东",
+    "name": "上海迪士尼乐园",
+    "price": null,
+    "duration": 600,
+    "tags": [
+      "固定",
+      "娱乐"
+    ],
+    "open": "08:30",
+    "close": "20:30",
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "固定、娱乐"
+  },
+  {
+    "id": "苏州_定慧寺",
+    "city": "苏州",
+    "region": "古城",
+    "name": "定慧寺",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "银杏",
+      "寺庙"
+    ],
+    "open": "07:15",
+    "close": "17:00",
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "银杏、寺庙",
+    "address": "苏州市姑苏区定慧寺巷34号（第三方参考）",
+    "addressSource": "https://you.ctrip.com/sight/suzhou11/1833685.html",
+    "addressChecked": "2026-11-27",
+    "access": "临顿路站2号口（参考）",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Suzhou_-_Dinghui-Tempel_-_0010.jpg",
+    "photoNote": "2016年9月22日历史建筑实拍"
+  },
+  {
+    "id": "苏州_道前街",
+    "city": "苏州",
+    "region": "古城",
+    "name": "道前街",
+    "price": 0,
+    "duration": 35,
+    "tags": [
+      "银杏",
+      "大片赏秋"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "银杏、大片赏秋"
+  },
+  {
+    "id": "苏州_怡园",
+    "city": "苏州",
+    "region": "古城",
+    "name": "怡园",
+    "price": 15,
+    "duration": 50,
+    "tags": [
+      "园林"
+    ],
+    "open": "07:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "园林",
+    "address": "苏州市姑苏区人民路1265号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_艺圃",
+    "city": "苏州",
+    "region": "古城",
+    "name": "艺圃",
+    "price": 10,
+    "duration": 50,
+    "tags": [
+      "园林"
+    ],
+    "open": "07:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "园林",
+    "address": "苏州市姑苏区文衙弄5-7号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_沧浪亭",
+    "city": "苏州",
+    "region": "古城",
+    "name": "沧浪亭",
+    "price": 15,
+    "duration": 50,
+    "tags": [
+      "园林"
+    ],
+    "open": "07:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "园林",
+    "address": "苏州市姑苏区沧浪亭街3号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_可园",
+    "city": "苏州",
+    "region": "古城",
+    "name": "可园",
+    "price": 20,
+    "duration": 45,
+    "tags": [
+      "园林"
+    ],
+    "open": "07:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "园林",
+    "address": "苏州市姑苏区人民路708号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_环秀山庄",
+    "city": "苏州",
+    "region": "古城",
+    "name": "环秀山庄",
+    "price": 15,
+    "duration": 40,
+    "tags": [
+      "园林"
+    ],
+    "open": "07:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "园林",
+    "address": "苏州市姑苏区景德路272号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_耦园",
+    "city": "苏州",
+    "region": "古城",
+    "name": "耦园",
+    "price": 20,
+    "duration": 60,
+    "tags": [
+      "园林"
+    ],
+    "open": "07:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "园林",
+    "address": "苏州市姑苏区小新桥巷5-9号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_网师园",
+    "city": "苏州",
+    "region": "古城",
+    "name": "网师园",
+    "price": 30,
+    "duration": 60,
+    "tags": [
+      "园林"
+    ],
+    "open": "07:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "园林",
+    "address": "苏州市姑苏区阔家头巷11号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_苏州博物馆本馆",
+    "city": "苏州",
+    "region": "古城",
+    "name": "苏州博物馆本馆",
+    "price": 0,
+    "duration": 90,
+    "tags": [
+      "室内",
+      "预约"
+    ],
+    "open": "09:00",
+    "close": "17:00",
+    "lastEntry": "16:00",
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "室内、预约"
+  },
+  {
+    "id": "苏州_双塔",
+    "city": "苏州",
+    "region": "古城",
+    "name": "双塔",
+    "price": null,
+    "duration": 20,
+    "tags": [
+      "建筑"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "建筑"
+  },
+  {
+    "id": "苏州_苏州文庙",
+    "city": "苏州",
+    "region": "古城",
+    "name": "苏州文庙",
+    "price": null,
+    "duration": 35,
+    "tags": [
+      "建筑"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "建筑",
+    "address": "人民路613号",
+    "addressSource": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whbf/list_tt.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_十全街",
+    "city": "苏州",
+    "region": "古城",
+    "name": "十全街",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "商业",
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业、街景"
+  },
+  {
+    "id": "苏州_西中市",
+    "city": "苏州",
+    "region": "古城",
+    "name": "西中市",
+    "price": 0,
+    "duration": 30,
+    "tags": [
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景"
+  },
+  {
+    "id": "苏州_双塔市集",
+    "city": "苏州",
+    "region": "古城",
+    "name": "双塔市集",
+    "price": 0,
+    "duration": 40,
+    "tags": [
+      "餐饮"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "餐饮"
+  },
+  {
+    "id": "苏州_养育巷",
+    "city": "苏州",
+    "region": "古城",
+    "name": "养育巷",
+    "price": 0,
+    "duration": 25,
+    "tags": [
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景"
+  },
+  {
+    "id": "苏州_仓街",
+    "city": "苏州",
+    "region": "古城",
+    "name": "仓街",
+    "price": 0,
+    "duration": 50,
+    "tags": [
+      "商业"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "商业"
+  },
+  {
+    "id": "苏州_平江路",
+    "city": "苏州",
+    "region": "古城",
+    "name": "平江路",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "街景"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景"
+  },
+  {
+    "id": "苏州_苏式下午茶",
+    "city": "苏州",
+    "region": "古城",
+    "name": "苏式下午茶",
+    "price": null,
+    "duration": 45,
+    "tags": [
+      "餐饮",
+      "室内"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "餐饮、室内"
+  },
+  {
+    "id": "苏州_评弹",
+    "city": "苏州",
+    "region": "古城",
+    "name": "评弹",
+    "price": null,
+    "duration": 60,
+    "tags": [
+      "娱乐",
+      "室内"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "娱乐、室内"
+  },
+  {
+    "id": "苏州_西园寺",
+    "city": "苏州",
+    "region": "西北",
+    "name": "西园寺",
+    "price": 5,
+    "duration": 75,
+    "tags": [
+      "银杏",
+      "寺庙"
+    ],
+    "open": "07:30",
+    "close": "17:30",
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "银杏、寺庙",
+    "address": "苏州市姑苏区留园路西园弄18号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Xiyuan_Temple,_Suzhou_(4).jpg",
+    "photoNote": "2011年12月13日历史实拍，非实时叶况"
+  },
+  {
+    "id": "苏州_留园",
+    "city": "苏州",
+    "region": "西北",
+    "name": "留园",
+    "price": 45,
+    "duration": 90,
+    "tags": [
+      "园林",
+      "红枫",
+      "预约"
+    ],
+    "open": "07:30",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "园林、红枫、预约",
+    "address": "苏州市姑苏区留园路338号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lingering_Garden,_Suzhou.jpg",
+    "photoNote": "历史实拍，非实时叶况"
+  },
+  {
+    "id": "苏州_虎丘",
+    "city": "苏州",
+    "region": "西北",
+    "name": "虎丘",
+    "price": 60,
+    "duration": 120,
+    "tags": [
+      "银杏",
+      "红枫",
+      "步行多"
+    ],
+    "open": "07:30",
+    "close": "17:30",
+    "lastEntry": "17:00",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "银杏、红枫、步行多"
+  },
+  {
+    "id": "苏州_山塘街",
+    "city": "苏州",
+    "region": "西北",
+    "name": "山塘街",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "街景",
+      "商业"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "街景、商业"
+  },
+  {
+    "id": "苏州_绣娘丝绸",
+    "city": "苏州",
+    "region": "西北",
+    "name": "绣娘丝绸",
+    "price": null,
+    "duration": 30,
+    "tags": [
+      "购物",
+      "营业待确认"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "购物、营业待确认",
+    "notice": "历史门店营业状态未确认；请先查询品牌在营门店。"
+  },
+  {
+    "id": "苏州_枫桥路",
+    "city": "苏州",
+    "region": "西北",
+    "name": "枫桥路",
+    "price": 0,
+    "duration": 40,
+    "tags": [
+      "红枫"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "红枫"
+  },
+  {
+    "id": "苏州_枫桥景区",
+    "city": "苏州",
+    "region": "西北",
+    "name": "枫桥景区",
+    "price": 0,
+    "duration": 45,
+    "tags": [
+      "街景"
+    ],
+    "open": "06:30",
+    "close": "21:00",
+    "lastEntry": null,
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "街景"
+  },
+  {
+    "id": "苏州_寒山寺",
+    "city": "苏州",
+    "region": "西北",
+    "name": "寒山寺",
+    "price": 20,
+    "duration": 50,
+    "tags": [
+      "寺庙"
+    ],
+    "open": null,
+    "close": null,
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "寺庙",
+    "address": "苏州市姑苏区寒山寺弄24号",
+    "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
+    "addressChecked": "2026-11-27"
+  },
+  {
+    "id": "苏州_虎丘湿地公园",
+    "city": "苏州",
+    "region": "西北",
+    "name": "虎丘湿地公园",
+    "price": 0,
+    "duration": 60,
+    "tags": [
+      "水杉",
+      "公园"
+    ],
+    "open": "06:00",
+    "close": "20:00",
+    "lastEntry": null,
+    "status": "reference",
+    "source": "前期会话整理，未在本次独立复核",
+    "coords": null,
+    "highlights": "水杉、公园"
+  },
+  {
+    "id": "苏州_天平山",
+    "city": "苏州",
+    "region": "远郊",
+    "name": "天平山",
+    "price": 30,
+    "duration": 150,
+    "tags": [
+      "红枫",
+      "大片赏秋",
+      "远郊",
+      "低优先"
+    ],
+    "open": "08:00",
+    "close": "17:00",
+    "lastEntry": "16:30",
+    "status": "official_regular",
+    "source": "苏州市园林和绿化管理局常规票价及冬季开放表（2026-11-27复核；特别公告另计）",
+    "coords": null,
+    "sourceUrls": [
+      "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
+      "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
+    ],
+    "highlights": "红枫、大片赏秋、远郊、低优先",
+    "notice": "远郊低优先备选，不安排进默认行程。"
+  }
+]
