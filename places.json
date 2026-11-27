@@ -16,7 +16,11 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "街景、梧桐"
+    "highlights": "梧桐街景、花园洋房",
+    "address": "新华路211弄、329弄（外国弄堂一带）",
+    "addressSource": "https://www.shcn.gov.cn/col6991/20251124/1301891.html",
+    "addressChecked": "2026-11-27",
+    "access": "交通大学站（10/11号线），步行至新华路；弄堂内有居民，请安静参观。"
   },
   {
     "id": "上海_番禺路",
@@ -34,7 +38,11 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "街景"
+    "highlights": "街景",
+    "address": "番禺路390号（幸福里对面参考点）",
+    "addressSource": "https://www.shcn.gov.cn/col6991/20260114/1304113.html",
+    "addressChecked": "2026-11-27",
+    "access": "交通大学站10/11号线，步行约10分钟（区政府指引）"
   },
   {
     "id": "上海_幸福路",
@@ -473,7 +481,10 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "商业、室内"
+    "highlights": "商业、室内",
+    "address": "淮海中路550号",
+    "addressSource": "https://www.shanghai.gov.cn/nw4411/20260331/0da131f98f81403f8715de28d749258b.html",
+    "addressChecked": "2026-11-27"
   },
   {
     "id": "上海_TX淮海",
@@ -492,7 +503,10 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "商业、室内"
+    "highlights": "商业、室内",
+    "address": "淮海中路523号",
+    "addressSource": "https://www.thepaper.cn/newsDetail_forward_34329403",
+    "addressChecked": "2026-11-27"
   },
   {
     "id": "上海_淮海中路",
@@ -605,11 +619,11 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "日落、江景",
+    "highlights": "陆家嘴滨江观外滩日落，近处观陆家嘴建筑",
     "address": "上海市浦东新区滨江大道2777号（美术馆地址，室外入口待确认）",
     "addressSource": "https://www.museumofartpd.org.cn/visit",
     "addressChecked": "2026-11-27",
-    "access": "陆家嘴站2号口（美术馆官方指引）",
+    "access": "地铁2号线陆家嘴站2号口；室外长廊若受限，改走附近可通行滨江步道",
     "notice": "美术馆11月16日至12月15日临时闭馆；室外长廊通行未确认，若受限改去附近浦东滨江观景。",
     "noticeSource": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=8932fc1dc76e4a84a1570f183ac8a48a"
   },
@@ -651,7 +665,10 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "交通"
+    "highlights": "交通",
+    "address": "滨江大道3510号",
+    "addressSource": "https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html",
+    "addressChecked": "2026-11-27"
   },
   {
     "id": "上海_东金线轮渡",
@@ -659,7 +676,7 @@
     "region": "滨江",
     "name": "东金线轮渡",
     "price": 2,
-    "duration": 20,
+    "duration": 25,
     "tags": [
       "交通",
       "夜景"
@@ -670,9 +687,11 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "交通、夜景",
-    "address": "东昌路渡口（浦东上船）",
-    "notice": "双人参考4元；抵达即生成待确认费用，实际乘船后再确认。末班参考18:15。"
+    "highlights": "东昌路上船，金陵东路下船；途中回望陆家嘴天际线",
+    "address": "滨江大道3510号（东昌路渡口上船）",
+    "notice": "单人2元，双人4元；浦东运营时间参考07:15–18:15，当日以运营方为准。",
+    "addressSource": "https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html",
+    "addressChecked": "2026-11-27"
   },
   {
     "id": "上海_金陵东路渡口",
@@ -690,7 +709,10 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "交通"
+    "highlights": "交通",
+    "address": "中山东二路141号",
+    "addressSource": "https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html",
+    "addressChecked": "2026-11-27"
   },
   {
     "id": "上海_外滩",
@@ -725,13 +747,17 @@
     "close": "17:00",
     "lastEntry": "16:30",
     "status": "reference",
-    "source": "前期会话整理，未在本次独立复核",
+    "source": "上海市文旅推广网及上海市文旅局常规开放时间",
     "coords": null,
     "highlights": "红枫、大片赏秋",
     "address": "上海市嘉定区东大街314号",
     "addressSource": "https://cmp.whlyj.sh.gov.cn/CMP/tpr_view.ac?id=623877541c5e4e3ea231f5a7bc9195b2",
     "addressChecked": "2026-11-27",
-    "access": "11号线嘉定北站，换嘉定12路至博乐广场站"
+    "access": "11号线嘉定北站，换嘉定12路至博乐广场站",
+    "sourceUrls": [
+      "https://www.meet-in-shanghai.net/cn/shanghai-cultural-relics-protection-unit/autumn-garden-280031/",
+      "https://whlyj.sh.gov.cn/gqfc/20251208/0dfe34adeca34480b0fa03aa397958fc.html"
+    ]
   },
   {
     "id": "上海_州桥老街",
@@ -863,10 +889,10 @@
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
     "highlights": "银杏、寺庙",
-    "address": "苏州市姑苏区定慧寺巷34号（第三方参考）",
-    "addressSource": "https://you.ctrip.com/sight/suzhou11/1833685.html",
+    "address": "定慧寺巷34号",
+    "addressSource": "https://news.2500sz.com/doc/2024/11/30/1120396.shtml",
     "addressChecked": "2026-11-27",
-    "access": "临顿路站2号口（参考）",
+    "access": "临顿路站（1/6号线）2号口，步行约500米",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Suzhou_-_Dinghui-Tempel_-_0010.jpg",
     "photoNote": "2016年9月22日历史建筑实拍"
   },
@@ -912,7 +938,8 @@
     "highlights": "园林",
     "address": "苏州市姑苏区人民路1265号",
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
-    "addressChecked": "2026-11-27"
+    "addressChecked": "2026-11-27",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_艺圃",
@@ -937,7 +964,8 @@
     "highlights": "园林",
     "address": "苏州市姑苏区文衙弄5-7号",
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
-    "addressChecked": "2026-11-27"
+    "addressChecked": "2026-11-27",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_沧浪亭",
@@ -962,7 +990,8 @@
     "highlights": "园林",
     "address": "苏州市姑苏区沧浪亭街3号",
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
-    "addressChecked": "2026-11-27"
+    "addressChecked": "2026-11-27",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_可园",
@@ -987,7 +1016,8 @@
     "highlights": "园林",
     "address": "苏州市姑苏区人民路708号",
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
-    "addressChecked": "2026-11-27"
+    "addressChecked": "2026-11-27",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_环秀山庄",
@@ -1012,7 +1042,8 @@
     "highlights": "园林",
     "address": "苏州市姑苏区景德路272号",
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
-    "addressChecked": "2026-11-27"
+    "addressChecked": "2026-11-27",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_耦园",
@@ -1037,7 +1068,8 @@
     "highlights": "园林",
     "address": "苏州市姑苏区小新桥巷5-9号",
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
-    "addressChecked": "2026-11-27"
+    "addressChecked": "2026-11-27",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_网师园",
@@ -1062,7 +1094,8 @@
     "highlights": "园林",
     "address": "苏州市姑苏区阔家头巷11号",
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
-    "addressChecked": "2026-11-27"
+    "addressChecked": "2026-11-27",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_苏州博物馆本馆",
@@ -1175,7 +1208,10 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "餐饮"
+    "highlights": "餐饮",
+    "address": "石匠弄2号（近定慧寺巷）",
+    "addressSource": "https://visitsuzhou.cn/zh-CN/restaurants/shuangta-market-coffee",
+    "addressChecked": "2026-11-27"
   },
   {
     "id": "苏州_养育巷",
@@ -1296,14 +1332,18 @@
     "close": "17:30",
     "lastEntry": null,
     "status": "reference",
-    "source": "前期会话整理，未在本次独立复核",
+    "source": "第三方景点资料，停止入园时间存在差异，不单独展示",
     "coords": null,
     "highlights": "银杏、寺庙",
     "address": "苏州市姑苏区留园路西园弄18号",
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
     "addressChecked": "2026-11-27",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Xiyuan_Temple,_Suzhou_(4).jpg",
-    "photoNote": "2011年12月13日历史实拍，非实时叶况"
+    "photoNote": "2011年12月13日历史实拍，非实时叶况",
+    "sourceUrls": [
+      "https://www.haoliday.com/zh/explore/suzhou/p/west-garden-temple",
+      "https://you.ctrip.com/sight/suzhou11/3764.html"
+    ]
   },
   {
     "id": "苏州_留园",
@@ -1332,7 +1372,8 @@
     "addressSource": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201508/M6FUI6TUJ8GHG2JA0TGTLRYA1VTYYLVT.shtml",
     "addressChecked": "2026-11-27",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Lingering_Garden,_Suzhou.jpg",
-    "photoNote": "历史实拍，非实时叶况"
+    "photoNote": "历史实拍，非实时叶况",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_虎丘",
@@ -1356,7 +1397,8 @@
       "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
       "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
     ],
-    "highlights": "银杏、红枫、步行多"
+    "highlights": "银杏、红枫、步行多",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_山塘街",
@@ -1394,8 +1436,8 @@
     "status": "reference",
     "source": "前期会话整理，未在本次独立复核",
     "coords": null,
-    "highlights": "购物、营业待确认",
-    "notice": "历史门店营业状态未确认；请先查询品牌在营门店。"
+    "highlights": "丝绸围巾",
+    "notice": "建议出发前确认在营门店，按实际门店导航。"
   },
   {
     "id": "苏州_枫桥路",
@@ -1435,7 +1477,8 @@
       "https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml",
       "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
     ],
-    "highlights": "街景"
+    "highlights": "街景",
+    "checked": "2026-11-27"
   },
   {
     "id": "苏州_寒山寺",
@@ -1501,6 +1544,7 @@
       "https://ylj.suzhou.gov.cn/szsylj/kfsj/wztt.shtml"
     ],
     "highlights": "红枫、大片赏秋、远郊、低优先",
-    "notice": "远郊低优先备选，不安排进默认行程。"
+    "notice": "远郊低优先备选，不安排进默认行程。",
+    "checked": "2026-11-27"
   }
 ]

@@ -14,18 +14,19 @@
       "b": "虹桥站",
       "min": 40,
       "max": 55,
-      "description": "2号线直达",
+      "description": "江苏路站 → 2号线往虹桥方向 → 虹桥火车站",
       "status": "规划估算，非实时导航",
-      "reversible": true
+      "reversible": false
     },
     {
       "a": "上海酒店",
       "b": "新华路",
       "min": 25,
       "max": 35,
-      "description": "11号线交通大学＋步行",
+      "description": "江苏路站 → 11号线往迪士尼方向 → 交通大学站 → 步行",
       "status": "规划估算，非实时导航",
-      "reversible": true
+      "reversible": true,
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html"
     },
     {
       "a": "上海酒店",
@@ -33,15 +34,6 @@
       "min": 10,
       "max": 20,
       "description": "步行",
-      "status": "规划估算，非实时导航",
-      "reversible": true
-    },
-    {
-      "a": "幸福路",
-      "b": "浦东美术馆室外日落长廊",
-      "min": 40,
-      "max": 55,
-      "description": "10号线转2号线",
       "status": "规划估算，非实时导航",
       "reversible": true
     },
@@ -65,22 +57,13 @@
       "fareSingle": 2
     },
     {
-      "a": "金陵东路渡口",
-      "b": "上海酒店",
-      "min": 35,
-      "max": 45,
-      "description": "南京东路2号线",
-      "status": "规划估算，非实时导航",
-      "reversible": true
-    },
-    {
       "a": "上海酒店",
       "b": "上海迪士尼乐园",
       "min": 65,
       "max": 80,
-      "description": "11号线直达",
+      "description": "江苏路站 → 11号线往迪士尼方向 → 迪士尼站，步行至乐园入口",
       "status": "规划估算，非实时导航",
-      "reversible": true
+      "reversible": false
     },
     {
       "a": "上海酒店",
@@ -96,9 +79,10 @@
       "b": "武康路",
       "min": 20,
       "max": 30,
-      "description": "11号线交通大学＋步行",
+      "description": "江苏路站 → 11号线往迪士尼方向 → 交通大学站 → 步行",
       "status": "规划估算，非实时导航",
-      "reversible": true
+      "reversible": true,
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html"
     },
     {
       "a": "淮海中路",
@@ -115,15 +99,6 @@
       "min": 30,
       "max": 45,
       "description": "8号线人民广场转2号线",
-      "status": "规划估算，非实时导航",
-      "reversible": true
-    },
-    {
-      "a": "苏州站",
-      "b": "苏州酒店",
-      "min": 25,
-      "max": 40,
-      "description": "4号线乐桥，步行或换1号线",
       "status": "规划估算，非实时导航",
       "reversible": true
     },
@@ -150,9 +125,10 @@
       "b": "双塔市集",
       "min": 5,
       "max": 15,
-      "description": "步行",
+      "description": "沿定慧寺巷，经罗汉院双塔一带步行至双塔市集",
       "status": "规划估算，非实时导航",
-      "reversible": true
+      "reversible": true,
+      "source": "https://news.2500sz.com/doc/2024/11/30/1120396.shtml"
     },
     {
       "a": "苏州酒店",
@@ -226,6 +202,347 @@
       "status": "规划估算，非实时导航",
       "reversible": false,
       "fareSingle": 2
+    },
+    {
+      "a": "新华路",
+      "b": "番禺路",
+      "min": 5,
+      "max": 15,
+      "description": "沿新华路步行至番禺路",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://www.shcn.gov.cn/col7343/20241227/1275366.html"
+    },
+    {
+      "a": "番禺路",
+      "b": "幸福路",
+      "min": 5,
+      "max": 15,
+      "description": "步行逛幸福里周边街区",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://www.shcn.gov.cn/col6991/20260114/1304113.html"
+    },
+    {
+      "a": "新华路",
+      "b": "幸福路",
+      "min": 10,
+      "max": 25,
+      "description": "步行经番禺路",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "幸福路",
+      "b": "上生·新所",
+      "min": 10,
+      "max": 20,
+      "description": "街区步行",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://www.shcn.gov.cn/col7343/20261005/1318848.html"
+    },
+    {
+      "a": "番禺路",
+      "b": "上生·新所",
+      "min": 10,
+      "max": 20,
+      "description": "沿番禺路街区步行",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://www.shcn.gov.cn/col5826/20250710/1293969.html"
+    },
+    {
+      "a": "幸福路",
+      "b": "浦东美术馆室外日落长廊",
+      "min": 40,
+      "max": 60,
+      "description": "步行至交通大学站 → 11号线往嘉定北/花桥方向至江苏路 → 换2号线往浦东方向至陆家嘴站2号口 → 步行至滨江",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false,
+      "source": "https://www.museumofartpd.org.cn/visit"
+    },
+    {
+      "a": "新华路",
+      "b": "浦东美术馆室外日落长廊",
+      "min": 40,
+      "max": 60,
+      "description": "步行至交通大学站 → 11号线往嘉定北/花桥方向至江苏路 → 换2号线往浦东方向至陆家嘴站2号口 → 步行至滨江",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false,
+      "source": "https://www.museumofartpd.org.cn/visit"
+    },
+    {
+      "a": "番禺路",
+      "b": "浦东美术馆室外日落长廊",
+      "min": 40,
+      "max": 60,
+      "description": "步行至交通大学站 → 11号线往嘉定北/花桥方向至江苏路 → 换2号线往浦东方向至陆家嘴站2号口 → 步行至滨江",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false,
+      "source": "https://www.museumofartpd.org.cn/visit"
+    },
+    {
+      "a": "上生·新所",
+      "b": "浦东美术馆室外日落长廊",
+      "min": 40,
+      "max": 60,
+      "description": "步行至交通大学站 → 11号线往嘉定北/花桥方向至江苏路 → 换2号线往浦东方向至陆家嘴站2号口 → 步行至滨江",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false,
+      "source": "https://www.museumofartpd.org.cn/visit"
+    },
+    {
+      "a": "浦东美术馆室外日落长廊",
+      "b": "东金线轮渡",
+      "min": 15,
+      "max": 25,
+      "description": "沿可通行滨江步道走到东昌路渡口；候船及乘船在下一张轮渡卡处理",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false,
+      "source": "https://www.loongwander.com/zh-CN/article/pudong-art-museum"
+    },
+    {
+      "a": "陆家嘴滨江",
+      "b": "东金线轮渡",
+      "min": 15,
+      "max": 30,
+      "description": "沿滨江步道到东昌路渡口",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false
+    },
+    {
+      "a": "金陵东路渡口",
+      "b": "上海酒店",
+      "min": 35,
+      "max": 45,
+      "description": "步行至南京东路站 → 2号线往虹桥方向 → 江苏路站 → 步行回酒店",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false,
+      "source": "https://www.metroman.cn/cities/shanghai/lines/line-2"
+    },
+    {
+      "a": "东金线轮渡",
+      "b": "上海酒店",
+      "min": 35,
+      "max": 45,
+      "description": "下船后步行至南京东路站 → 2号线往虹桥方向 → 江苏路站 → 步行回酒店（不含候船及航行）",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false
+    },
+    {
+      "a": "浦东美术馆室外日落长廊",
+      "b": "上海酒店",
+      "min": 35,
+      "max": 50,
+      "description": "错过轮渡时：陆家嘴站2号线往虹桥方向至江苏路，步行回酒店",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false
+    },
+    {
+      "a": "武康路",
+      "b": "湖南路",
+      "min": 5,
+      "max": 15,
+      "description": "沿武康路至湖南路交叉口步行",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://shanghairoots.com/zh/streets/"
+    },
+    {
+      "a": "湖南路",
+      "b": "五原路",
+      "min": 5,
+      "max": 15,
+      "description": "沿相邻街区步行",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://shanghairoots.com/zh/streets/"
+    },
+    {
+      "a": "五原路",
+      "b": "复兴公园",
+      "min": 25,
+      "max": 45,
+      "description": "步行至复兴中路方向；不想多走可打车",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "复兴公园",
+      "b": "淮海中路",
+      "min": 10,
+      "max": 20,
+      "description": "步行前往淮海中路商圈",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "淮海中路",
+      "b": "HAI550",
+      "min": 5,
+      "max": 15,
+      "description": "淮海中路550号；按实际所在位置步行",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://www.shanghai.gov.cn/nw4411/20260331/0da131f98f81403f8715de28d749258b.html"
+    },
+    {
+      "a": "HAI550",
+      "b": "TX淮海",
+      "min": 3,
+      "max": 8,
+      "description": "淮海中路550号至523号，过街步行",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://www.thepaper.cn/newsDetail_forward_34329403"
+    },
+    {
+      "a": "TX淮海",
+      "b": "上海酒店",
+      "min": 30,
+      "max": 45,
+      "description": "步行至淮海中路站，13号线至南京西路，站外换乘2号线往虹桥方向到江苏路站",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false
+    },
+    {
+      "a": "HAI550",
+      "b": "上海酒店",
+      "min": 30,
+      "max": 45,
+      "description": "步行至淮海中路站，13号线至南京西路，站外换乘2号线到江苏路站",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": false
+    },
+    {
+      "a": "苏州酒店",
+      "b": "养育巷",
+      "min": 5,
+      "max": 15,
+      "description": "从酒店步行至养育巷附近",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "养育巷",
+      "b": "道前街",
+      "min": 8,
+      "max": 18,
+      "description": "古城内步行至道前街；以实际起点为准",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://news.2500sz.com/doc/2024/11/30/1120396.shtml"
+    },
+    {
+      "a": "道前街",
+      "b": "留园",
+      "min": 20,
+      "max": 40,
+      "description": "跨至古城西北片区，优先查询公交/地铁或打车",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "西园寺",
+      "b": "山塘街",
+      "min": 15,
+      "max": 30,
+      "description": "留园路、广济路一带步行或短程公交/打车",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://www.suzhou.gov.cn/szsrmzf/mszx/202606/d9a4a81efc1e407b8d87a2a649187992.shtml"
+    },
+    {
+      "a": "双塔市集",
+      "b": "怡园",
+      "min": 15,
+      "max": 30,
+      "description": "古城内步行或短程打车；怡园人民路1265号",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "怡园",
+      "b": "平江路",
+      "min": 15,
+      "max": 30,
+      "description": "前往平江路南段，步行或短程打车",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "双塔市集",
+      "b": "平江路",
+      "min": 10,
+      "max": 20,
+      "description": "沿古城巷道前往平江路南段",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true,
+      "source": "https://koracn.com/zh/suzhou/shuangta-market"
+    },
+    {
+      "a": "怡园",
+      "b": "苏州酒店",
+      "min": 10,
+      "max": 20,
+      "description": "步行回酒店（依实际酒店入口）",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "双塔市集",
+      "b": "苏州酒店",
+      "min": 20,
+      "max": 35,
+      "description": "步行或从临顿路站乘1号线向西；依实际起点",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "平江路",
+      "b": "苏州酒店",
+      "min": 20,
+      "max": 40,
+      "description": "步行/短程打车，或从临顿路站乘1号线向西",
+      "status": "规划耗时估算，非实时导航",
+      "reversible": true
+    },
+    {
+      "a": "虹桥机场T2",
+      "b": "上海酒店",
+      "min": 35,
+      "max": 50,
+      "description": "虹桥2号航站楼站 → 2号线往市区方向 → 江苏路站 → 步行至酒店",
+      "status": "规划耗时估算",
+      "reversible": false
+    },
+    {
+      "a": "上海迪士尼乐园",
+      "b": "上海酒店",
+      "min": 65,
+      "max": 80,
+      "description": "迪士尼站 → 11号线往嘉定北或花桥方向 → 江苏路站 → 步行至酒店",
+      "status": "规划耗时估算",
+      "reversible": false
+    },
+    {
+      "a": "苏州酒店",
+      "b": "苏州站",
+      "min": 25,
+      "max": 40,
+      "description": "养育巷站 → 1号线往钟南街方向至乐桥 → 换4号线往龙道浜方向至苏州火车站",
+      "status": "规划耗时估算",
+      "reversible": false
+    },
+    {
+      "a": "苏州站",
+      "b": "苏州酒店",
+      "min": 25,
+      "max": 40,
+      "description": "苏州火车站 → 4号线往同里方向至乐桥 → 换1号线往木渎方向至养育巷 → 步行至酒店",
+      "status": "规划耗时估算",
+      "reversible": false
     }
   ],
   "schedule": [
@@ -235,7 +552,9 @@
       "direction": "迪士尼",
       "first": "06:10",
       "last": "22:58",
-      "status": "前期查询参考，旅行日期待复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "江苏路",
@@ -243,7 +562,9 @@
       "direction": "嘉定北",
       "first": "05:56",
       "last": "23:16",
-      "status": "前期查询参考，旅行日期待复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "迪士尼",
@@ -251,7 +572,9 @@
       "direction": "嘉定北",
       "first": "05:58",
       "last": "22:30",
-      "status": "前期查询参考，旅行日期待复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "迪士尼",
@@ -259,7 +582,9 @@
       "direction": "花桥",
       "first": "06:02",
       "last": "22:25",
-      "status": "前期查询参考，旅行日期待复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "嘉定北",
@@ -267,7 +592,9 @@
       "direction": "迪士尼",
       "first": "05:36",
       "last": "22:10",
-      "status": "前期查询参考，旅行日期待复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "江苏路",
@@ -275,7 +602,9 @@
       "direction": "虹桥方向",
       "first": "05:44",
       "last": "23:38",
-      "status": "前期查询参考，旅行日期待复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "陆家嘴",
@@ -283,7 +612,9 @@
       "direction": "虹桥方向",
       "first": "05:31",
       "last": "23:24",
-      "status": "前期查询参考，旅行日期待复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "淮海中路",
@@ -353,9 +684,10 @@
       "station": "东昌路渡口",
       "line": "东金线",
       "direction": "金陵东路",
-      "first": null,
+      "first": "07:15",
       "last": "18:15",
-      "status": "前期查询参考，旅行日期待复核"
+      "status": "上海市政府交通指南；当日班次以上海轮渡为准",
+      "source": "https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html"
     },
     {
       "station": "东昌路渡口",
@@ -371,7 +703,9 @@
       "direction": "浦东机场",
       "first": "05:52",
       "last": "22:24",
-      "status": "前期会话参考，未在本轮逐站复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "江苏路",
@@ -387,7 +721,9 @@
       "direction": "虹桥方向",
       "first": "05:34",
       "last": "23:27",
-      "status": "前期会话参考，未在本轮逐站复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "人民广场",
@@ -403,7 +739,9 @@
       "direction": "虹桥方向",
       "first": "05:39",
       "last": "23:32",
-      "status": "前期会话参考，未在本轮逐站复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "静安寺",
@@ -419,7 +757,9 @@
       "direction": "市区",
       "first": "05:33",
       "last": "22:50",
-      "status": "前期会话参考，未在本轮逐站复核"
+      "status": "上海地铁2026-04-13发布时刻参考",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260413/d8e14c16213246eba8fac7c23b2b04af.html",
+      "checked": "2026-11-27"
     },
     {
       "station": "淮海中路",
@@ -587,7 +927,8 @@
       "direction": "东昌路",
       "first": "07:15",
       "last": "18:30",
-      "status": "前期会话参考，未在本轮逐站复核"
+      "status": "上海市政府交通指南；当日班次以上海轮渡为准",
+      "source": "https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html"
     }
   ]
 }
