@@ -81,3 +81,26 @@ button.recommend-button{border:0;padding:4px 0;min-height:44px;background:transp
 .journey-times b{font:600 23px/1.5 var(--font-number);font-variant-numeric:tabular-nums;color:var(--brown)}.journey-times small{font-size:12px}.journey-times small:nth-of-type(1){grid-column:1}.journey-times small:nth-of-type(2){grid-column:3}
 .overview-section-tools{display:flex;align-items:center;gap:7px;flex-shrink:0}.overview-section-tools .overview-nights{font-size:10px}.overview-section-tools button{padding:3px;min-height:44px;font-size:12px;font-weight:400;color:var(--muted);white-space:nowrap}
 .overview-section-row{gap:5px}.update-result{font-size:12px;color:var(--muted);line-height:1.75;overflow-wrap:anywhere}
+
+/* v0.14.2: scoped interaction refinements; artwork and base palette retained. */
+.discovery-actions,.detail-actions{display:flex;align-items:center;justify-content:space-between;min-height:44px;flex-wrap:nowrap}
+.discovery-actions>.navigation-icon,.detail-actions>.navigation-icon{margin-left:auto}
+.placecard{display:flex;flex-direction:column}.placecard>.discovery-actions{margin-top:auto;padding-top:10px}
+.placecard .navigation-icon>span,.detail-actions .navigation-icon>span,.stay-record .navigation-icon>span{background:var(--line)}
+.guide-section>h3{display:table;font-family:var(--font-ui);font-weight:650;color:var(--brown);border-left:3px solid #a6ad91;background:#f5eddf;padding:3px 8px;border-radius:0 5px 5px 0;margin:16px 0 8px}
+.detail-transport{background:#edf0e8;border-radius:12px;padding:12px;margin:14px 0;color:var(--green);font-size:13px;line-height:1.7}
+.detail-transport h3{margin:0 0 7px;color:var(--green);font:600 14px/1.5 var(--font-ui)}.detail-transport p{font-size:13px;margin:4px 0}.detail-transport .route-steps{margin:0;padding-left:18px}
+.expense-description{margin:7px 0 10px}.expense-description label{font-size:12px;margin:0 0 6px;color:var(--muted)}.expense-description input{font-size:14px;min-height:44px;background:#f5efe5;border:0;border-radius:10px}
+.legacy-expense-info{font-size:12px;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}.legacy-expense-info p{margin:4px 0}
+.recommend-origin{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:14px}.recommend-origin strong{color:var(--brown);background:#f3e8d6;border-radius:7px;padding:4px 9px;font-weight:600}
+.itinerary-item .itinerary-actions{gap:3px}.itinerary-item .item-action-left{gap:0;flex-wrap:nowrap}.itinerary-item .recommend-button{font-size:12px;min-width:0;flex:0 1 auto}.itinerary-item .recommend-button>span{padding:0 7px}
+.itinerary-item .item-circle>span{background:var(--line);width:38px;height:38px}.itinerary-item .remove-button{color:#98745e}
+.itinerary-item .item-circle{flex:0 0 44px}
+.item-action-tools>.navigation-icon{margin-right:auto}
+.itinerary-item.collapsed-item{display:flex;align-items:center;gap:10px;padding:12px 14px;min-height:48px;background:#fff!important;opacity:1;border:1px solid var(--line);border-radius:16px}
+.collapsed-item>svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.itinerary-item.collapsed-item h3{margin:0;color:var(--brown)!important;font:500 15px/1.5 var(--font-ui);text-decoration:none;opacity:1;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.collapsed-item>span{color:var(--muted)}.collapsed-item::before{background:var(--green)}
+.add-results{max-height:38dvh;overflow:auto;margin:10px 0}.add-result{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;text-align:left;padding:8px 3px}.add-result strong{font-size:14px;font-weight:500}.add-result small{color:var(--muted);font-size:12px}.add-result:disabled{opacity:.5}.add-return{margin-bottom:10px}
+.record .legacy-record-detail{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:380px){.itinerary-item .recommend-button{font-size:11px}.itinerary-item .recommend-button>span{padding:0 5px}.itinerary-item .itinerary-actions{gap:0}.itinerary-item .item-action-left{gap:0}}
