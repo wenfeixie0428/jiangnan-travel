@@ -55,3 +55,29 @@ button.navigation-icon{display:inline-flex;align-items:center;justify-content:ce
 .walk-route.compact-navigation .route-detail{display:none}
 dialog.item-menu-dialog{width:min(420px,calc(100% - 24px));padding:17px;min-height:0;height:fit-content}
 .item-menu-dialog .menu-list{gap:8px;margin:0}.item-menu-dialog .menu-list button{min-height:44px;margin:0;font-weight:500}
+
+/* v0.14.1: fixed action columns, compact routes and in-page fixed arrangements. */
+.route.route-simple{display:grid;grid-template-columns:18px minmax(0,1fr) max-content 44px;align-items:center;gap:6px;padding:6px 8px;min-height:0}
+.route-simple .transport-symbol{display:flex;align-items:center}.transport-symbol svg{width:18px;height:18px}
+.route-simple .route-name{margin:0;min-width:0;line-height:1.5;font-size:12px;color:var(--green);overflow-wrap:anywhere}
+.route-duration{font:500 12px/1.5 var(--font-number);white-space:nowrap}
+.route.route-unknown{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;gap:8px;padding:6px 8px}
+.route-unknown .route-name{margin:0;overflow-wrap:anywhere;color:var(--green)}
+.route-complex .route-top{display:flex;align-items:center;gap:8px}.route-complex .route-top strong{flex:1}.route-complex .route-top b{white-space:nowrap}.route-complex .route-top .navigation-icon{margin-left:0}
+.itinerary-item .itinerary-actions{display:grid;grid-template-columns:minmax(0,1fr) 90px;align-items:center;gap:8px}
+.item-action-left{display:flex;flex-wrap:wrap;align-items:center;gap:3px 5px;min-width:0}
+.item-action-tools{display:flex;align-items:center;justify-content:flex-end;width:90px;min-width:90px;margin-left:0}
+button.recommend-button{border:0;padding:4px 0;min-height:44px;background:transparent;box-shadow:none;color:var(--green);font-size:13px;font-weight:500;flex-shrink:0}
+.recommend-button>span{display:flex;align-items:center;justify-content:center;min-height:36px;padding:0 11px;border-radius:10px;background:#B9C0A333;white-space:nowrap}
+.itinerary-actions .ticket-inline{display:flex;flex-wrap:wrap;gap:2px;border:0;padding:0;margin:0;min-width:0;max-width:100%}
+.itinerary-actions .ticket-inline button{font-size:12px;line-height:1.5;white-space:normal;padding:4px 5px;min-height:44px;max-width:100%;overflow-wrap:anywhere}
+.next-relation{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);align-items:center;gap:8px;margin:8px 0 12px}
+.next-relation>div{padding:12px;border-radius:12px;background:var(--line);min-width:0}.next-relation>div:last-child{background:#B9C0A333}.next-relation>span{text-align:center;color:var(--muted)}
+.next-relation small{display:block;font-size:12px;margin-bottom:5px}.next-relation strong{display:block;font-size:19px;line-height:1.5;overflow-wrap:anywhere;font-weight:600;color:var(--brown)}
+.original-next{color:var(--green);font-size:13px}.preview-order{font-size:13px!important;line-height:1.8;color:var(--muted);overflow-wrap:anywhere}
+.fixed-inline{padding:0 12px;margin:-5px 0 16px;border-radius:12px;background:white}.fixed-inline article{padding:13px 0;border-bottom:1px solid var(--line)}.fixed-inline article:last-child{border-bottom:0}.fixed-inline h3{font-size:15px;line-height:1.65;margin:5px 0}.fixed-inline p{font-size:13px;color:var(--muted)}
+.fixed-shortcuts button[aria-expanded=true]{background:#B9C0A333;color:var(--green)}
+.journey-times{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);gap:3px 5px;align-items:center;margin-top:9px;text-align:center}
+.journey-times b{font:600 23px/1.5 var(--font-number);font-variant-numeric:tabular-nums;color:var(--brown)}.journey-times small{font-size:12px}.journey-times small:nth-of-type(1){grid-column:1}.journey-times small:nth-of-type(2){grid-column:3}
+.overview-section-tools{display:flex;align-items:center;gap:7px;flex-shrink:0}.overview-section-tools .overview-nights{font-size:10px}.overview-section-tools button{padding:3px;min-height:44px;font-size:12px;font-weight:400;color:var(--muted);white-space:nowrap}
+.overview-section-row{gap:5px}.update-result{font-size:12px;color:var(--muted);line-height:1.75;overflow-wrap:anywhere}
